@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lips Signature — Métodos GCM | Dra. Caru Moreno" />
+  <title>Lips Signature — Dra. Caru Moreno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ── Scoped styles for lips.html rich content ── */
+
+    .lips-rule {
+      width: 100%;
+      height: 1px;
+      background: #C9B8A4;
+      margin: 36px 0;
+    }
+
+    .lips-subheading {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 20px;
+      font-weight: 400;
+      color: #3D2B1F;
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .lips-body {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 400;
+      line-height: 1.8;
+      color: #3D2B1F;
+      margin-bottom: 14px;
+    }
+
+    /* Protocol cards */
+    .protocol-card {
+      border: 1px solid #C9B8A4;
+      border-radius: 4px;
+      padding: 20px 24px;
+      background: #F6E7D0;
+      margin-bottom: 12px;
+    }
+
+    .protocol-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .protocol-card-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      font-weight: 500;
+      color: #3D2B1F;
+      margin-bottom: 10px;
+      line-height: 1.2;
+    }
+
+    .protocol-card p {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.75;
+      color: #3D2B1F;
+      margin: 0;
+    }
+
+    /* Before/after grid */
+    .ba-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .ba-pair {
+      display: flex;
+      gap: 8px;
+    }
+
+    .ba-pair figure {
+      flex: 1;
+      margin: 0;
+    }
+
+    .ba-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #92613C;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .ba-pair img {
+      width: 100%;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+    }
+
+    /* Procedure blocks */
+    .procedure-block {
+      margin-bottom: 28px;
+    }
+
+    .procedure-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .procedure-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 18px;
+      font-weight: 400;
+      color: #3D2B1F;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .procedure-block p {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.75;
+      color: #3D2B1F;
+      margin: 0;
+    }
+
+    /* Steps list */
+    .steps-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .steps-list li {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid #C9B8A4;
+    }
+
+    .steps-list li:first-child {
+      border-top: 1px solid #C9B8A4;
+    }
+
+    .step-num {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 26px;
+      font-weight: 400;
+      color: #92613C;
+      line-height: 1;
+      flex-shrink: 0;
+      min-width: 24px;
+      padding-top: 2px;
+    }
+
+    .step-text {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.7;
+      color: #3D2B1F;
+    }
+
+    .step-text strong {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .faq-item {
+      padding: 14px 0;
+      border-bottom: 1px solid #C9B8A4;
+    }
+
+    .faq-item:first-child {
+      border-top: 1px solid #C9B8A4;
+    }
+
+    .faq-q {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      color: #92613C;
+      margin-bottom: 6px;
+      line-height: 1.5;
+    }
+
+    .faq-a {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      color: #3D2B1F;
+      line-height: 1.75;
+      margin: 0;
+    }
+  </style>
+  <script src="tracking.js"></script>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1123501681491774&ev=PageView&noscript=1" /></noscript>
+
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <img src="logo_cgm_transparent.png" alt="CGM" class="logo-cgm">
+    <div class="header-name">Caru Moreno</div>
+    <div class="header-clinic">Dermatologia &amp; Estética Avançada</div>
+    <div class="header-rule"></div>
+  </header>
+
+  <!-- BACK -->
+  <nav class="back-nav">
+    <a class="back-link" href="index.html"><span class="back-arrow">←</span> Voltar</a>
+  </nav>
+
+  <!-- CONTENT -->
+  <p class="detail-label">Métodos GCM</p>
+  <h1 class="detail-title">Lips Signature</h1>
+
+  <!-- Intro -->
+  <p class="lips-body">Os lábios são a moldura do sorriso e, portanto, essenciais para valorizar a harmonia facial como um todo. No entanto, fatores como o envelhecimento natural, exposição ambiental e hábitos cotidianos provocam perda de colágeno, afinamento, ressecamento e alterações no contorno labial e perilabial.</p>
+  <p class="lips-body">Pensando em oferecer uma solução completa e personalizada para esses desafios, desenvolvi a Lips Signature, minha marca registrada em tratamentos labiais. Muito além do preenchimento convencional, esse protocolo exclusivo trata com profundidade não só os lábios, mas toda a região ao redor deles. Com segurança, precisão e naturalidade, garante resultados duradouros em diferentes estágios de necessidade.</p>
+  <p class="lips-body">A Lips Signature combina estrategicamente técnicas avançadas de preenchimento, skinbooster, ultrassom microfocado (UF/Liftera) e lasers Zye + intra-oral. Assim, alcança resultados naturais e consistentes, com até 30% de economia em relação a sessões avulsas.</p>
+
+  <div class="lips-rule"></div>
+
+  <!-- Protocol cards -->
+  <h2 class="lips-subheading">Três Protocolos, Um Propósito</h2>
+
+  <div class="protocol-card">
+    <p class="protocol-card-title">Lips ReVitalize</p>
+    <p>Voltado para lábios afinados e envelhecidos, esse protocolo não se limita apenas ao preenchimento labial. A abordagem contempla toda a região labial e perilabial, tratando áreas como o código de barras, região supralabial, linhas de marionete e suporte inferior. Ao combinar preenchimento, skinbooster, laser intra-oral e UF/Liftera, trata o envelhecimento labial, redefine o cupid's bow, suaviza rugas periorais e promove firmeza contínua com estímulo profundo de colágeno.</p>
+  </div>
+
+  <div class="protocol-card">
+    <p class="protocol-card-title">Lips Boost</p>
+    <p>Ideal para quem deseja projeção equilibrada, mas com naturalidade absoluta. Utiliza ácido hialurônico de forma estratégica, ultrassom microfocado (UF/Liftera) e laser Zye. Além de realçar o volume e contorno dos lábios, também trata a região perilabial como um todo, suavizando linhas ao redor, corrigindo pequenas assimetrias e redefinindo o contorno global.</p>
+  </div>
+
+  <div class="protocol-card">
+    <p class="protocol-card-title">Lips Hydra and Glow</p>
+    <p>Perfeito para lábios secos e regiões adjacentes que precisam de hidratação profunda e duradoura. Combina o skinbooster de ácido hialurônico com o laser Zye, restaurando a hidratação, corrigindo microfissuras labiais e atenuando linhas superficiais. Oferece um brilho espelhado por até nove meses, proporcionando conforto, viço natural e textura uniforme.</p>
+  </div>
+
+  <div class="lips-rule"></div>
+
+  <!-- Why -->
+  <h2 class="lips-subheading">Por que criei a Lips Signature?</h2>
+  <p class="lips-body">Necessidades diferentes, soluções personalizadas — independentemente do protocolo escolhido, toda a região labial e perilabial é tratada de forma completa. O que muda é a ênfase: volume, hidratação profunda ou firmeza estrutural.</p>
+  <p class="lips-body">Sinergia de tecnologias — ao associar preenchedores, skinboosters, ultrassom microfocado e lasers, potencializamos o estímulo de colágeno, refinamos textura e definimos contorno com resultado superior e menor tempo de recuperação.</p>
+  <p class="lips-body">Custo-benefício superior — reunir procedimentos em protocolo integrado diminui honorários e concentra sessões, resultando em valores cerca de 30% menores do que a compra isolada de cada serviço.</p>
+  <p class="lips-body">Padrão de segurança — todos os protocolos seguem análise facial minuciosa, mapeamento vascular ultrassônico quando necessário e uso de insumos premium. Kit pós-procedimento exclusivo incluso.</p>
+
+  <div class="lips-rule"></div>
+
+  <!-- Before & After -->
+  <h2 class="lips-subheading">Antes × Depois</h2>
+
+  <div class="ba-grid">
+    <div class="ba-pair">
+      <figure>
+        <span class="ba-label">Antes</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/antes-4.jpg" alt="Antes 1">
+      </figure>
+      <figure>
+        <span class="ba-label">Depois</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/depois-4.jpg" alt="Depois 1">
+      </figure>
+    </div>
+
+    <div class="ba-pair">
+      <figure>
+        <span class="ba-label">Antes</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/labios-volume-2.jpg" alt="Antes 2">
+      </figure>
+      <figure>
+        <span class="ba-label">Depois</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/Design-sem-nome-12.jpg" alt="Depois 2">
+      </figure>
+    </div>
+
+    <div class="ba-pair">
+      <figure>
+        <span class="ba-label">Antes</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/antes-2.jpg" alt="Antes 3">
+      </figure>
+      <figure>
+        <span class="ba-label">Depois</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/depois-2.jpg" alt="Depois 3">
+      </figure>
+    </div>
+
+    <div class="ba-pair">
+      <figure>
+        <span class="ba-label">Antes</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/labios-projecao.jpg" alt="Antes 4">
+      </figure>
+      <figure>
+        <span class="ba-label">Depois</span>
+        <img src="https://www.carumoreno.com.br/wp-content/uploads/2025/06/labios-projecao.png" alt="Depois 4">
+      </figure>
+    </div>
+  </div>
+
+  <div class="lips-rule"></div>
+
+  <!-- Kit -->
+  <h2 class="lips-subheading">Kit pós-procedimento incluso</h2>
+  <p class="lips-body">Cada versão da Lips Signature acompanha um trio de autocuidado pensado para prolongar benefícios:</p>
+  <p class="lips-body">— Bálsamo restaurador que cria película protetora e acelera cicatrização.</p>
+  <p class="lips-body">— Gloss ou batom hidratante que realça cor natural durante adaptação.</p>
+  <p class="lips-body">— Água micelar que limpa sem irritar e mantém hidratação.</p>
+
+  <!-- Steps -->
+  <h2 class="lips-subheading">Etapas da jornada Lips Signature</h2>
+  <ol class="steps-list">
+    <li>
+      <span class="step-num">1</span>
+      <span class="step-text"><strong>Consulta especializada</strong>Analiso proporções faciais, histórico médico e metas.</span>
+    </li>
+    <li>
+      <span class="step-num">2</span>
+      <span class="step-text"><strong>Planejamento digital</strong>Fotos padronizadas e mapeamento vascular ultrassônico quando necessário.</span>
+    </li>
+    <li>
+      <span class="step-num">3</span>
+      <span class="step-text"><strong>Sessão integrativa</strong>Combino técnicas do protocolo escolhido, otimizando seu tempo.</span>
+    </li>
+    <li>
+      <span class="step-num">4</span>
+      <span class="step-text"><strong>Check-up de 15 dias</strong>Reviso resposta tissular e oriento retoques futuros.</span>
+    </li>
+  </ol>
+
+  <div class="lips-rule"></div>
+
+  <!-- Procedures -->
+  <h2 class="lips-subheading">Conheça os Procedimentos</h2>
+
+  <div class="procedure-block">
+    <p class="procedure-title">Preenchimento Labial</p>
+    <p>Com ácido hialurônico equilibrado, restauro volume e contorno sem exageros. A técnica respeita zonas de segurança e preserva naturalidade. O sorriso ganha projeção suave e valoriza traços faciais imediatamente.</p>
+  </div>
+
+  <div class="procedure-block">
+    <p class="procedure-title">Skinbooster</p>
+    <p>Microinjeções de ácido hialurônico fluido elevam hidratação intradérmica por até nove meses. Rachaduras diminuem enquanto o viço aumenta. A aplicação com cânula é praticamente indolor, com downtime mínimo.</p>
+  </div>
+
+  <div class="procedure-block">
+    <p class="procedure-title">Ultrassom Microfocado</p>
+    <p>Concentra energia em pontos precisos e estimula colágeno profundo. As bordas ficam definidas sem crescer demais. O lábio adquire firmeza progressiva e aspecto rejuvenescido.</p>
+  </div>
+
+  <div class="procedure-block">
+    <p class="procedure-title">Laser Intra-oral</p>
+    <p>Aplicado internamente, aquece a mucosa e estimula neocolagênese sem agredir a superfície. Melhora vascularização e intensifica a cor natural do vermelhão. O lábio fica mais firme, macio e vibrante.</p>
+  </div>
+
+  <div class="lips-rule"></div>
+
+  <!-- FAQ -->
+  <h2 class="lips-subheading">Perguntas Frequentes</h2>
+  <ul class="faq-list">
+    <li class="faq-item">
+      <p class="faq-q">A aplicação dói?</p>
+      <p class="faq-a">Graças à anestesia tópica e, eventualmente, ao bloqueio local, o desconforto costuma ser mínimo. Uso cânulas e agulhas ultrafinas, reduzindo o trauma tecidual.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Quanto tempo dura o resultado?</p>
+      <p class="faq-a">Entre nove e dezoito meses. Além do volume imediato, o estímulo contínuo de colágeno prolonga a firmeza.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Preciso de repouso?</p>
+      <p class="faq-a">Repouso formal não é necessário. Evite exercícios intensos, banhos quentes e bebidas alcoólicas nas primeiras 24 horas.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">O laser intra-oral escurece o vermelhão?</p>
+      <p class="faq-a">Pelo contrário. Melhora a vascularização interna e intensifica a cor natural do lábio, deixando-o mais vivo.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Posso combinar com harmonização facial?</p>
+      <p class="faq-a">Sim. Planejar rosto e lábios simultaneamente garante equilíbrio global e resultado mais harmônico.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Existe idade mínima?</p>
+      <p class="faq-a">Recomendo aguardar a maioridade. Casos específicos como assimetrias congênitas podem ser avaliados individualmente.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Há contraindicações absolutas?</p>
+      <p class="faq-a">Sim: gestação, infecção ativa nos lábios, alergia a componentes dos preenchedores e doenças autoimunes não controladas.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Quanto tempo leva a sessão?</p>
+      <p class="faq-a">Em média, quarenta minutos. Você sai do consultório já com resultado perceptível.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">O resultado fica artificial?</p>
+      <p class="faq-a">Não. A técnica prioriza naturalidade, harmonizando proporções e respeitando sua anatomia.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">O protocolo é reversível?</p>
+      <p class="faq-a">Sim. Como uso ácido hialurônico, posso aplicar hialuronidase para dissolver o preenchedor se necessário.</p>
+    </li>
+    <li class="faq-item">
+      <p class="faq-q">Quanto tempo antes de um evento devo agendar?</p>
+      <p class="faq-a">Idealmente, duas semanas. Assim, eventuais inchaços se resolvem e ajustes finos podem ser feitos no check-up.</p>
+    </li>
+  </ul>
+
+  <!-- CTA -->
+  <a
+    class="cta-row"
+    style="animation-delay: 520ms;"
+    href="https://wa.me/5521996256065?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20tenho%20interesse%20no%20Lips%20Signature.%20Pode%20me%20contar%20mais%3F"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <span class="cta-left">Quero assinar</span>
+    <span class="cta-right">Abrir WhatsApp →</span>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>Dra. Ana Carulina Moreno</p>
+    <p>CRM: 52.97133-2 | RQE: 21135</p>
+    <p>Barra da Tijuca, Rio de Janeiro — RJ</p>
+  </footer>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,301 @@
+/* ─────────────────────────────────────────────────────────────
+   styles.css — Dra. Caru Moreno · shared stylesheet
+   ───────────────────────────────────────────────────────────── */
+
+/* ─── Reset ──────────────────────────────────────────────────── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── Base ───────────────────────────────────────────────────── */
+body {
+  background-color: #F7EEE4;
+  color: #3D2B1F;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ─── Layout shell ───────────────────────────────────────────── */
+.page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+/* ─── Shared header ──────────────────────────────────────────── */
+.site-header {
+  text-align: center;
+  padding: 48px 0 28px;
+}
+
+/* CGM logo image */
+.logo-cgm {
+  height: 72px;
+  width: auto;
+  display: block;
+  margin: 0 auto 16px;
+}
+
+.header-name {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: #3D2B1F;
+  letter-spacing: 0.01em;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.header-clinic {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #92613C;
+}
+
+.header-rule {
+  width: 40px;
+  height: 1px;
+  background: #C9B8A4;
+  margin: 18px auto 0;
+}
+
+/* ─── Section label ──────────────────────────────────────────── */
+.section-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #92613C;
+  margin-bottom: 12px;
+}
+
+/* ─── Section spacing ────────────────────────────────────────── */
+.section {
+  margin-top: 32px;
+}
+
+/* ─── Row card (index links) ─────────────────────────────────── */
+.row-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid #C9B8A4;
+  border-radius: 4px;
+  padding: 18px 22px;
+  text-decoration: none;
+  background-color: transparent;
+  transition: background-color 180ms ease;
+  margin-bottom: 8px;
+}
+
+.row-card:hover {
+  background-color: #F6E7D0;
+}
+
+.row-card:last-child {
+  margin-bottom: 0;
+}
+
+.row-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: #3D2B1F;
+  line-height: 1.15;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.row-title--medium {
+  font-weight: 500;
+}
+
+.cta-left--medium {
+  font-weight: 500;
+}
+
+.row-meta {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #92613C;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: transform 180ms ease;
+}
+
+.row-card:hover .row-meta {
+  transform: translateX(3px);
+}
+
+/* ─── CTA row (filled, WhatsApp / course) ────────────────────── */
+.cta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background-color: #92613C;
+  border-radius: 4px;
+  padding: 18px 22px;
+  text-decoration: none;
+  transition: background-color 180ms ease, filter 180ms ease;
+  margin-top: 32px;
+}
+
+.cta-row:hover {
+  background-color: #7a5030;
+  filter: brightness(1.08);
+}
+
+.cta-left {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1.15;
+}
+
+.cta-right {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #fff;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ─── Back navigation ────────────────────────────────────────── */
+.back-nav {
+  padding-top: 28px;
+  margin-bottom: 28px;
+}
+
+.back-link {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #92613C;
+  text-decoration: none;
+  letter-spacing: 0.03em;
+  transition: opacity 150ms ease;
+}
+
+.back-link:hover {
+  opacity: 0.7;
+}
+
+.back-arrow {
+  display: inline-block;
+  transition: transform 150ms ease;
+}
+
+.back-link:hover .back-arrow {
+  transform: translateX(-3px);
+}
+
+/* ─── Detail page content ────────────────────────────────────── */
+.detail-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #92613C;
+  margin-bottom: 10px;
+}
+
+.detail-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 32px;
+  font-weight: 400;
+  color: #3D2B1F;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #C9B8A4;
+}
+
+.detail-body {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.7;
+  color: #3D2B1F;
+}
+
+/* ─── Footer ─────────────────────────────────────────────────── */
+.site-footer {
+  text-align: center;
+  margin-top: 52px;
+  padding-top: 24px;
+  border-top: 1px solid #C9B8A4;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  color: #92613C;
+  line-height: 1.8;
+}
+
+/* ─── Animations ─────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header — shared across all pages */
+.logo-cgm     { animation: fadeUp 500ms ease-out both; animation-delay:   0ms; }
+.header-name  { animation: fadeUp 500ms ease-out both; animation-delay:  80ms; }
+.header-clinic{ animation: fadeUp 500ms ease-out both; animation-delay: 160ms; }
+.header-rule  { animation: fadeUp 500ms ease-out both; animation-delay: 220ms; }
+
+/* index.html — CTA delay set via inline style on the element */
+.cta-row      { animation: fadeUp 500ms ease-out both; }
+
+/* index.html — sections and row cards (these selectors only match index) */
+.section:nth-of-type(1) .section-label        { animation: fadeUp 500ms ease-out both; animation-delay: 340ms; }
+.section:nth-of-type(1) .row-card             { animation: fadeUp 500ms ease-out both; animation-delay: 400ms; }
+.section:nth-of-type(2) .section-label        { animation: fadeUp 500ms ease-out both; animation-delay: 460ms; }
+.section:nth-of-type(2) .row-card:nth-child(2){ animation: fadeUp 500ms ease-out both; animation-delay: 520ms; }
+.section:nth-of-type(2) .row-card:nth-child(3){ animation: fadeUp 500ms ease-out both; animation-delay: 580ms; }
+.section:nth-of-type(3) .section-label        { animation: fadeUp 500ms ease-out both; animation-delay: 640ms; }
+.section:nth-of-type(3) .row-card             { animation: fadeUp 500ms ease-out both; animation-delay: 700ms; }
+
+/* detail pages — back nav, content, CTA (CTA delay set via inline style) */
+.back-nav    { animation: fadeUp 500ms ease-out both; animation-delay: 280ms; }
+.detail-label{ animation: fadeUp 500ms ease-out both; animation-delay: 340ms; }
+.detail-title{ animation: fadeUp 500ms ease-out both; animation-delay: 400ms; }
+.detail-body { animation: fadeUp 500ms ease-out both; animation-delay: 460ms; }
+
+/* Footer — comes last on all pages */
+.site-footer  { animation: fadeUp 500ms ease-out both; animation-delay: 700ms; }
+
+/* ─── Reduced motion ─────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
